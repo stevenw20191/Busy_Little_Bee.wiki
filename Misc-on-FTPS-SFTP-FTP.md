@@ -5,3 +5,4 @@
 reference:
  - [https://www.secureblackbox.com/kb/articles/FTPS-vs-SFTP.rst](https://www.secureblackbox.com/kb/articles/FTPS-vs-SFTP.rst)
  - [https://www.jscape.com/blog/bid/75602/understanding-key-differences-between-ftp-ftps-and-sftp](https://www.jscape.com/blog/bid/75602/understanding-key-differences-between-ftp-ftps-and-sftp)
+ - [X509 Certification](https://stormpath.com/blog/what-x509-certificate)

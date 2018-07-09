@@ -1,5 +1,5 @@
-1. Both FTPS and FPS have to channel, one for command channel (port 21), the other one is data channel (on-demand port)
-2 SFTP just have one connection channel (Port 22)
+1. Both FTPS and FPS have two channel, one for command channel (port 21), the other one is data channel (on-demand port)
+2. SFTP just have one connection channel (Port 22)
 3. SFTP is SSH on FTP (security shell), FTPS is FTP over SSL/TLS
 
 reference:

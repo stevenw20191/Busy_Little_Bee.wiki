@@ -1,6 +1,6 @@
-1. SAML 2.0 protocol
+1. SAML 2.0 protocol (Security Assertion Markup Language)
   - **oneLogin** company provide total solution for SAML protocol
-2. OAuth 2
+2. OAuth 2 (Open Authorization)
   - **Auth0** is a company, that sells an identity management platform with authentication and authorization services.
 3. JWT (Json Web Token)
 

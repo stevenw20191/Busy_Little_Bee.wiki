@@ -8,3 +8,4 @@ reference:
  - [https://developers.onelogin.com/saml](https://developers.onelogin.com/saml)
  - [X509 Certification](https://stormpath.com/blog/what-x509-certificate)
  - [https://auth0-docs.auth0.com/docs/quickstart/backend/java-spring-security](https://auth0-docs.auth0.com/docs/quickstart/backend/java-spring-security)
+ - [https://dzone.com/articles/saml-versus-oauth-which-one](https://dzone.com/articles/saml-versus-oauth-which-one)

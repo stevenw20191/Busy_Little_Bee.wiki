@@ -1,5 +1,6 @@
 - Difference between Docker and VirtualMachine
-
+   - VirtualMachine is virtual OS based on same hardware
+   - Docker is virtual Application (container) based on same OS
 
 - Docker image, docker containers, docker volumns
 

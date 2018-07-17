@@ -2,7 +2,7 @@
    - VirtualMachine is virtual OS based on same hardware
    - Docker is virtual Application (container) based on same OS
 
-- Docker image, docker containers, docker volumns
+- Docker Objects: docker-Image, Docker-Containers, docker-volumns and docker-nerwork
 
 - When try to run app(for example, "hello-world" - just print one line), Docker will take the following steps:
  1. The Docker client contacted the Docker daemon.

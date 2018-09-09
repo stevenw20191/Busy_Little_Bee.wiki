@@ -14,3 +14,4 @@ Spring Security OAuth2 (Autho server, resource server) good article:
  - [https://javadeveloperzone.com/spring-boot/spring-security-oauth-2-0-authentication-server/](https://javadeveloperzone.com/spring-boot/spring-security-oauth-2-0-authentication-server/)
  - [https://javadeveloperzone.com/spring-boot/spring-security-oauth-2-0-resource-server-example/](https://javadeveloperzone.com/spring-boot/spring-security-oauth-2-0-resource-server-example/)
  - [https://projects.spring.io/spring-security-oauth/docs/oauth2.html](https://projects.spring.io/spring-security-oauth/docs/oauth2.html)
+ - [https://spring.io/guides/tutorials/spring-boot-oauth2/](https://spring.io/guides/tutorials/spring-boot-oauth2/)

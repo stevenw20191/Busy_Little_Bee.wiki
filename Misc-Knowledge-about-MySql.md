@@ -17,6 +17,8 @@ Note: below are based on Mac OS
 8. Using "show tables" or "show tables in SCHEMA_NAME" command to show all table in one schema.
    using "show databases" command to show all schema in one db.
 
+9. Another start mysql server daemon is "mysql.server start" on Mac Os
+
 reference:
   - [https://dev.mysql.com/doc/refman/8.0/en/time-zone-support.html](https://dev.mysql.com/doc/refman/8.0/en/time-zone-support.html)
   - h[https://gist.github.com/nrollr/3f57fc15ded7dddddcc4e82fe137b58e](https://gist.github.com/nrollr/3f57fc15ded7dddddcc4e82fe137b58e)

@@ -1,5 +1,5 @@
-# Start Docker Server on local-host
-# Install AWS SAM packet
+#### Start Docker Server on local-host
+### Install AWS SAM packet
 # Enable aws-vault to make sure have resource access permission
   $ aws-vault exec dev
 # Enter into Python3 environemnt

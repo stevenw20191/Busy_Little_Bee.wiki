@@ -2,7 +2,7 @@
 #### Start Docker Server on local-host
 #### Install AWS SAM packet
 #### Enable aws-vault to make sure have resource access permission
-  $ aws-vault exec dev
+  $ aws-vault exec --assume-role-ttl 1h dev
 #### Enter into Python3 environemnt
   $ source ~/virtualenvironment/mypython3/bin/activate
 #### Go Lambda function folder, make sure template.yaml be there

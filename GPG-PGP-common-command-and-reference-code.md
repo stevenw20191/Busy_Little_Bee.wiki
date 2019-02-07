@@ -45,4 +45,7 @@ gpg --delete-key "User Name"
 4. Some GPG command sample
   http://irtfweb.ifa.hawaii.edu/~lockhart/gpg/
 
+5. Decrypt/Encrypt pgp file with signature sample code:
+  [https://www.programcreek.com/java-api-examples/?code=neopeak/brownsocks-payments-enets/brownsocks-payments-enets-master/src/java/org/brownsocks/payments/gateways/enets/pgp/BCPGPProvider.java](https://www.programcreek.com/java-api-examples/?code=neopeak/brownsocks-payments-enets/brownsocks-payments-enets-master/src/java/org/brownsocks/payments/gateways/enets/pgp/BCPGPProvider.java)
+
 

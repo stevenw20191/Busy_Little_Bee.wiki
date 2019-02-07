@@ -32,7 +32,7 @@ gpg --delete-secret-key "User Name"
 #delete public key from keyring
 gpg --delete-key "User Name"
 
-Some web site:
+# Some web site:
 1. GPG encrypt/decrypt sample code:
   http://grepcode.com/file/repo1.maven.org/maven2/org.bouncycastle/bcpg-jdk16/1.46/org/bouncycastle/openpgp/examples/KeyBasedFileProcessor.java?av=f
 

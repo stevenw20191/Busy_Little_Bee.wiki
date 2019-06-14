@@ -40,3 +40,6 @@
   -> list all images
 6. docker containers ls -a
   -> list all containers
+
+- How to find more docker images, from docker hub, like:
+  https://hub.docker.com/_/ubuntu (for example, to find ubuntu image)

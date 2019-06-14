@@ -25,3 +25,18 @@
   - https://docs.docker.com/docker-for-mac/space/
 - Docker on Mac have difference with on Linux
   - On Mac, docker deamon will start real virtual machine to simulate linux
+
+- Common docker commands:
+1. docker build -t test-data/flyway . 
+   -> build docker image named as test-data/flyway from dockerfile in same folder.
+2. docker run --env password=${DB_PASSWD} --env databasehost=${DB_HOST_URL} test-data/flyway
+   -> run docker image "test-data/flyway", and pass two environment variables, in below dockerfile, "ENTRYPOINT" can use these variables:
+   ENTRYPOINT ["sh", "-c","/var/www/webapp/flyway-5.2.4/flyway -user=MigrationUser -password=$password -url=jdbc:mysql://$databasehost:3306 -sqlMigrationPrefix=v -X -schemas=test_schema migrate"]
+3. docker ps 
+  -> List all container which is running
+4. docker exec -it xxxxxxx (container ID) /bin/bash
+  -> enter into one container
+5. docker images ls -a
+  -> list all images
+6. docker containers ls -a
+  -> list all containers

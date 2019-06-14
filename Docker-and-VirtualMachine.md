@@ -20,3 +20,6 @@
   - [https://docs.docker.com/engine/docker-overview/](https://docs.docker.com/engine/docker-overview/)
   - [https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
   - https://docs.docker.com/get-started/[https://docs.docker.com/get-started/](https://docs.docker.com/get-started/)
+
+# How to delete docker image and container on Mac:
+  - https://docs.docker.com/docker-for-mac/space/

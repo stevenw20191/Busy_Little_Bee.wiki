@@ -8,3 +8,38 @@ LINK:
 (https://javarevisited.blogspot.com/2018/07/10-object-oriented-design-principles.html)
 
 **Design Patten:**
+Basically 3 types categories: 
+1. **Creational Design Patterns:**
+ - **Singleton Pattern**
+ - **Factory Pattern**
+ - **Abstract Factory Pattern**
+ - **Builder Pattern**
+ - Prototype Pattern
+2. **Structural Design Patterns**
+ - **Adapter Pattern**
+ - Composite Pattern
+ - **Proxy Pattern**
+ - Flyweight Pattern
+ - Facade Pattern
+ - Bridge Pattern
+ - Decorator Pattern
+3. **Behavioral Design Patterns**
+ - Template Method Pattern
+ - Mediator Pattern
+ - Chain of Responsibility Pattern
+ - **Observer Pattern**
+ - Strategy Pattern
+ - Command Pattern
+ - State Pattern
+ - Visitor Pattern
+ - Interpreter Pattern
+ - Iterator Pattern
+ - Memento Pattern
+
+4. **Miscellaneous Design Patterns**
+ - DAO Design Pattern
+ - Dependency Injection Pattern
+ - MVC Pattern
+
+**More detailed example:**
+[https://www.journaldev.com/1827/java-design-patterns-example-tutorial](https://www.journaldev.com/1827/java-design-patterns-example-tutorial)

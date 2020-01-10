@@ -7,7 +7,7 @@ LINK:
  - 10 principles for OOP using Java programming:
 (https://javarevisited.blogspot.com/2018/07/10-object-oriented-design-principles.html)
 
-**Design Patten:**
+**Design Patten (GOF gang of four 四人帮）:** 
 Basically 3 types categories: 
 1. **Creational Design Patterns:**
  - **Singleton Pattern**

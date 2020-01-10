@@ -45,5 +45,5 @@ Basically 3 types categories:
 [https://www.journaldev.com/1827/java-design-patterns-example-tutorial](https://www.journaldev.com/1827/java-design-patterns-example-tutorial)
 
 **production and consumer problem:**
-[https://www.baeldung.com/java-wait-notify](https://www.baeldung.com/java-wait-notify)
-[https://www.geeksforgeeks.org/producer-consumer-solution-using-threads-java/](https://www.geeksforgeeks.org/producer-consumer-solution-using-threads-java/)
+- [https://www.baeldung.com/java-wait-notify](https://www.baeldung.com/java-wait-notify)
+- [https://www.geeksforgeeks.org/producer-consumer-solution-using-threads-java/](https://www.geeksforgeeks.org/producer-consumer-solution-using-threads-java/)
